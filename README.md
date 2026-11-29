@@ -1,6 +1,7 @@
 # Customer Segmentation for Marketing Optimization
 
 **Machine Learning Project 1 · AI Use Cases · SRH University of Applied Sciences, Leipzig**
+
 **Team 7:** Bharadwaj Pulipati · Yaswanth Manikanta Godavarthi
 
 ---
