@@ -1,0 +1,7 @@
+cluster,customers,share_%,over_limit_%,below_min_payment_%,utilisation,cash_advance_share,installment_ratio,full_payment_prc,purchases_frequency,cash_advance_frequency,balance_account,purchases_amount,full_purchases,installments,paid_advance,credit_limit,payments,nr_purchases
+Pay-in-Full Shoppers,1103,12.98,0.0,1.36,0.05,0.01,0.64,0.82,0.82,0.01,92.44,1045.14,151.7,527.63,0.0,4000.0,1186.63,15.0
+Big One-Off Spenders,1522,17.91,0.0,8.67,0.21,0.02,0.3,0.06,0.67,0.01,743.32,1336.71,852.34,284.85,0.0,6000.0,1373.59,15.0
+Low-Activity Installment Users,1309,15.4,0.0,15.36,0.04,0.02,0.77,0.13,0.57,0.0,27.25,225.6,0.0,177.05,0.0,2000.0,276.17,7.0
+Revolving Borrowers,1552,18.26,1.48,34.15,0.58,0.71,0.39,0.03,0.55,0.35,2437.75,521.69,246.27,134.16,1839.92,5000.0,1489.56,9.0
+Cash-Advance Only,1968,23.16,1.02,39.68,0.56,1.0,0.0,0.05,0.0,0.27,1440.99,0.0,0.0,0.0,1190.08,3000.0,750.54,0.0
+Maxed-Out,1045,12.3,16.84,59.23,0.82,0.09,0.53,0.01,0.62,0.03,1228.17,511.34,112.57,198.39,0.0,1500.0,624.23,11.0
